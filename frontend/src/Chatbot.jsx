@@ -26,6 +26,11 @@ const Chatbot = () => {
         { sender: "user", message },
         { sender: "bot", message: response.data.response },
       ]);
+
+      //print POST request
+      const responseData = response.data; // Access the data returned by the server
+      console.log(responseData); 
+
     } catch (error) {
       console.error("Error:", error);
       setChatMessages([
