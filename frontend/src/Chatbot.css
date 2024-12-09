@@ -8,12 +8,12 @@
 }
 
 .chat-window {
-  padding: 5px;
+  padding: 105px;
   max-height: 400px;
   overflow-y: auto;
   border: 1px solid #ddd;
   border-radius: 8px;
-  background-color: #fff;
+  background-color: rgb(182,128,128);
   margin-bottom: 20px;
 }
 
