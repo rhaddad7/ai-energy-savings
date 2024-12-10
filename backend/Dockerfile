@@ -12,7 +12,7 @@ RUN chmod +w kepler_data.csv
 # Install dependencies
 RUN pip install --no-cache-dir -r requirements.txt
 
-ENV MODEL_URL="instructlab-deployment.ilab.svc.cluster.local/v1"
+#ENV MODEL_URL="instructlab-deployment.ilab.svc.cluster.local/v1"
 
 # Expose port
 EXPOSE 8000
