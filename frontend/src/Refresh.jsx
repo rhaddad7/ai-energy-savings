@@ -38,7 +38,7 @@ function Refresh() {
                     <tr key={index}>
                     <td>{metric.timestamp}</td>
                     <td>{metric.instance}</td>
-                    <td>{metric.value.toFixed(4)}</td>
+                    <td>{metric.value}</td>
                     </tr>
                 ))}
                 </tbody>

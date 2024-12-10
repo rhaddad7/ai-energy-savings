@@ -34,7 +34,7 @@ def refreshPromData():
         start_time = parse_datetime("21d") 
         end_time = parse_datetime("now") 
         chunk_size = timedelta(hours=2) 
-        metric_data = prom.get_metric_range_data(metric_name='kepler_node_core_joules_total',
+        metric_data = prom.get_metric_range_data(metric_name='kepler_node_platform_joules_total',
                                                 start_time=start_time, 
                                                 end_time=end_time, 
                                                 chunk_size=chunk_size)
