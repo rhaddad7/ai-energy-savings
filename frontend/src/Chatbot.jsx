@@ -36,7 +36,7 @@ const Chatbot = () => {
       setChatMessages([
         ...chatMessages,
         { sender: "user", message },
-        { sender: "bot", message: "Houston "+responseData+" Something is wrong"},
+        { sender: "bot", message: "Houston we have a problem. Something is wrong"},
       ]);
     } finally {
       setLoading(false);
