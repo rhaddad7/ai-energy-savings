@@ -28,17 +28,17 @@ function Refresh() {
             <table border="1" style={{ width: "100%", textAlign: "left" }}>
                 <thead>
                 <tr>
-                    <th>Time Stamp</th>
-                    <th>Node Instance</th>
-                    <th>Value</th>
+                    <th>Timestamp</th>
+                    <th>OpenShift Node</th>
+                    <th>Value (in Joules)</th>
                 </tr>
                 </thead>
                 <tbody>
                 {metrics.map((metric, index) => (
                     <tr key={index}>
-                    <td>{metric.timestamp}</td>
+                    <td>{new Date(metric.timestamp).toLocaleString()}}</td>
                     <td>{metric.instance}</td>
-                    <td>{metric.value}</td>
+                    <td>{metric.value.toLocaleString()}</td>
                     </tr>
                 ))}
                 </tbody>
