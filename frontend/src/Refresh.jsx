@@ -36,7 +36,7 @@ function Refresh() {
                 <tbody>
                 {metrics.map((metric, index) => (
                     <tr key={index}>
-                    <td>{new Date(metric.timestamp).toLocaleString()}}</td>
+                    <td>{new Date(metric.timestamp).toLocaleString()}</td>
                     <td>{metric.instance}</td>
                     <td>{metric.value.toLocaleString()}</td>
                     </tr>
