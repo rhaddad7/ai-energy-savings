@@ -2,24 +2,24 @@
 .chatbot-container {
   margin: 50px auto;
   padding: 20px;
-  background-color: #f9f9f9;
+  background-color: #4c575d81;
   border-radius: 8px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
 .chat-window {
-  padding: 105px;
-  max-height: 400px;
+  padding: 5px;
+  min-height: 300px;
+  max-height: 500px;
   overflow-y: auto;
   border: 1px solid #ddd;
   border-radius: 8px;
-  background-color: rgb(182,128,128);
+  background-color: #3132339f;
   margin-bottom: 20px;
 }
 
 .message {
   display: flex;
-  margin-bottom: 10px;
 }
 
 .message.user {
@@ -34,11 +34,12 @@
   padding: 10px;
   border-radius: 5px;
   background-color: #f1f1f1;
-  max-width: 70%;
+  max-width: 80%;
+  word-wrap: break-word;
 }
 
 .message.user .message-content {
-  background-color: #feeeee;
+  background-color: #faf6f6;
   color: #c30000;
 }
 
@@ -68,6 +69,7 @@
   border: none;
   border-radius: 5px;
   cursor: pointer;
+  font-size: 120%;
 }
 
 .send-button:hover {

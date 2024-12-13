@@ -31,7 +31,7 @@ def refreshPromData():
             disable_ssl=True,
             headers={"Authorization": f"bearer {PROM_ACCESS_TOKEN}"},
         )
-        start_time = parse_datetime("21d") 
+        start_time = parse_datetime("7d") 
         end_time = parse_datetime("now") 
         chunk_size = timedelta(hours=2) 
         metric_data = prom.get_metric_range_data(metric_name='kepler_node_platform_joules_total',

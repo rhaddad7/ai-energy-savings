@@ -6,6 +6,13 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   background-color: rgb(213, 213, 213);
+  
+  padding: 0; /* Remove default paddings */
+  height: 100vh; /* Ensure it covers the full viewport height */
+  background-image: url('https://img.freepik.com/premium-vector/global-network-connections-with-points-lines-wireframe-background-abstract-connection-structure-polygonal-space-background_230610-123.jpg?semt=ais_hybrid'); /* Replace with your image path */
+  background-size: cover; /* Make the image cover the whole area */
+  background-repeat: repeat; /* Prevent the image from repeating */
+  background-position: center; /* Center the image */
 }
 
 code {
@@ -14,5 +21,5 @@ code {
 }
 
 div {
-  padding: 4%;;
+  padding: 2%;;
 }

@@ -3,7 +3,7 @@ import axios from "axios";
 import "./Chatbot.css";  // Add custom styles
 
 const backend_url = process.env.REACT_APP_BACKEND_URL
-console.log(`API Key: ${process.env.REACT_APP_BACKEND_URL}`);
+console.log(`Backend URL : ${backend_url}`);
 
 const Chatbot = () => {
   const [userMessage, setUserMessage] = useState("");
@@ -26,17 +26,12 @@ const Chatbot = () => {
         { sender: "user", message },
         { sender: "bot", message: response.data.response },
       ]);
-
-      //print POST request
-      const responseData = response.data; // Access the data returned by the server
-      console.log(responseData); 
-
     } catch (error) {
       console.error("Error:", error);
       setChatMessages([
         ...chatMessages,
         { sender: "user", message },
-        { sender: "bot", message: "Houston we have a problem. Something is wrong"},
+        { sender: "bot", message: "Something is wrong"},
       ]);
     } finally {
       setLoading(false);
@@ -54,14 +49,25 @@ const Chatbot = () => {
       sendMessage(userMessage);
     }
   };
-
+  function formatResponse(response) {
+    response = response.replace(/^-+\s*/, '');
+    response = response.replace(/\*\*/g, "").trim();
+    response = response.replace(/^.*\n/, '');
+    const points = response.split('\n').filter(line => line.trim() !== "");
+    
+    return (
+        points.map((point, index) => (
+          <p key={index}>{point.trim()}</p>
+        ))
+      );
+  }
   return (
     <div className="chatbot-container">
       <div className="chat-window">
         {chatMessages.map((msg, idx) => (
           <div key={idx} className={`message ${msg.sender}`}>
             <div className="message-content">
-              <strong>{msg.sender === "user" ? "You" : "Bot"}:</strong> {msg.message}
+              <strong>{msg.sender === "user" ? "You" : "Kepler Bot"}:</strong> {formatResponse(msg.message)}
             </div>
           </div>
         ))}
