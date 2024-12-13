@@ -114,7 +114,7 @@ def chat(userinput: ChatMessage):
     # Return the response as JSON
     return {'response': bot_response}
 
-# Define the route for chat interaction
+# Define the route for fetching Prometheus metrics
 @app.get('/refresh')
 def refresh():
     print("here")
