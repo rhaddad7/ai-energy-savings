@@ -10,11 +10,10 @@ WORKDIR /frontend
 # Copy the application code 
 COPY . . 
 
-# update permissions
-RUN chmod -R u+rwx /frontend/node_modules
-
 #run front end
-RUN npm install
+RUN sudo npm install
+# update permissions
+# RUN chmod -R u+rwx /frontend/node_modules
 
 # Expose the port your application listens on (if necessary) 
 EXPOSE 3000 
