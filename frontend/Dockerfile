@@ -11,11 +11,11 @@ WORKDIR /frontend
 COPY . . 
 
 #run front end
-#RUN npm install
-RUN npm install -g npm@11.0.0
+RUN npm install
+#RUN npm install -g npm@11.0.0
 # update permissions
-#RUN mkdir '/frontend/node_modules/.cache'
-#RUN chmod -R u+rwx /frontend/node_modules
+RUN mkdir '/frontend/node_modules/.cache'
+RUN chmod -R u+rwx /frontend/node_modules
 
 # Expose the port your application listens on (if necessary) 
 EXPOSE 3000 
