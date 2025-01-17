@@ -10,6 +10,9 @@ WORKDIR /frontend
 # Copy the application code 
 COPY . . 
 
+# update permissions
+RUN chmod -R u+rwx /frontend/node_modules
+
 #run front end
 RUN npm install
 
