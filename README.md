@@ -38,7 +38,7 @@ Kepler is a metrics exporter that uses eBPF to collect energy related system sta
 ***Install Operator***
 - Navigate to OperatorHub
 - Install Power Monitoring Operator
-- Enable User Defined projects to be monitored by creating a configmap in openshift-power-monitoring project
+- Enable User Defined projects to be monitored by creating a configmap in openshift-monitoring project
 ```
 apiVersion: v1
 kind: ConfigMap
