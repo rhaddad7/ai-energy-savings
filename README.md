@@ -57,7 +57,7 @@ Option 2 is to deploy an LLM directly on OpenShift by creating a build in OpenSh
 
 ***Application Local Install***
 ```
-git clone https://gitlab.consulting.redhat.com/ai-odyssey-2025/ai-driven-energy-savings-for-ran/ai-energy-savings.git
+git clone https://github.com/rhaddad7/ai-energy-savings.git
 ```
 
 ***Frontend***
